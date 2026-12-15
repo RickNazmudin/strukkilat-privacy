@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — StrukKilat</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0d47a1;
+      --border: #e2e8f0;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    h1 {
+      margin: 0 0 6px 0;
+      font-size: 26px;
+      color: var(--accent);
+    }
+
+    .updated {
+      margin: 0 0 24px 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .note {
+      background: #eff6ff;
+      border-left: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Kebijakan Privasi StrukKilat</h1>
+    <p class="updated">Terakhir diperbarui: 15 Desember 2026</p>
+
+    <p>
+      Kebijakan Privasi ini menjelaskan bagaimana aplikasi <strong>StrukKilat</strong>
+      (<code>com.strukkilat.app</code>) menangani izin perangkat, dokumen yang Anda cetak,
+      serta layanan pihak ketiga yang digunakan di dalam aplikasi.
+    </p>
+
+    <h2>1. Informasi &amp; Izin Perangkat yang Digunakan</h2>
+    <ul>
+      <li>
+        <strong>Bluetooth (Classic / SPP):</strong> Digunakan semata-mata untuk memindai,
+        memasangkan, dan menghubungkan perangkat Android Anda ke printer thermal Bluetooth,
+        serta mengirim perintah cetak ESC/POS. Pada Android 11 ke bawah, izin lokasi
+        (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) hanya diminta
+        sesuai persyaratan sistem Android untuk pemindaian Bluetooth dan tidak digunakan untuk
+        melacak lokasi Anda.
+      </li>
+      <li>
+        <strong>USB Host (USB OTG):</strong> Digunakan hanya untuk mendeteksi dan berkomunikasi
+        dengan printer thermal yang terhubung melalui kabel USB OTG.
+      </li>
+      <li>
+        <strong>Akses File Lokal (PDF, Gambar, Teks):</strong> Aplikasi hanya membaca file yang
+        secara eksplisit Anda pilih melalui pemilih file sistem (Storage Access Framework) atau
+        menu <em>Share / Open With</em>. Seluruh proses konversi ke format printer thermal
+        dilakukan secara lokal di perangkat Anda.
+      </li>
+      <li>
+        <strong>Web Bridge Lokal (<code>127.0.0.1</code>) &amp; Notifikasi:</strong> Jika Anda
+        mengaktifkan mode Local HTTP Server untuk integrasi Kasir Web, server hanya berjalan
+        secara lokal di dalam perangkat Anda (loopback <code>127.0.0.1</code>) dan dilindungi
+        token autentikasi. Izin notifikasi digunakan untuk menampilkan status layanan latar
+        belakang tersebut.
+      </li>
+    </ul>
+
+    <div class="note">
+      <strong>Tidak Ada Pengunggahan Struk ke Server Kami:</strong> StrukKilat tidak mengunggah,
+      menyimpan, atau mengirimkan isi struk, PDF, gambar, maupun data transaksi Anda ke server
+      eksternal milik pengembang.
+    </div>
+
+    <h2>2. Penyimpanan Data Lokal</h2>
+    <p>
+      Pengaturan printer, token koneksi Web Bridge lokal, dan riwayat cetak (untuk fitur cetak
+      ulang cepat) disimpan secara lokal di memori internal perangkat Anda. Anda dapat menghapus
+      riwayat cetak kapan saja dari dalam aplikasi atau dengan menghapus data aplikasi di
+      Pengaturan Android. Pencadangan otomatis cloud aplikasi (<code>allowBackup</code>)
+      dinonaktifkan untuk menjaga kerahasiaan data struk Anda.
+    </p>
+
+    <h2>3. Layanan Pihak Ketiga (Google AdMob)</h2>
+    <p>
+      StrukKilat menggunakan <strong>Google AdMob</strong> untuk menayangkan iklan dan
+      <strong>Google User Messaging Platform (UMP)</strong> untuk mengelola persetujuan iklan
+      sesuai regulasi privasi yang berlaku. Google AdMob dapat mengumpulkan dan memproses data
+      tertentu secara otomatis, termasuk:
+    </p>
+    <ul>
+      <li>Advertising ID perangkat Android dan pengenal perangkat lainnya.</li>
+      <li>Alamat IP (untuk perkiraan lokasi umum/negara), interaksi iklan, dan data diagnostik aplikasi.</li>
+    </ul>
+    <p>
+      Anda dapat mempelajari lebih lanjut bagaimana Google menggunakan data dari aplikasi yang
+      memakai layanannya di:
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+        https://policies.google.com/technologies/partner-sites
+      </a>
+      dan Kebijakan Privasi Google di:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+        https://policies.google.com/privacy
+      </a>.
+    </p>
+
+    <h2>4. Privasi Anak-Anak</h2>
+    <p>
+      StrukKilat adalah aplikasi utilitas bisnis/kasir dan tidak ditujukan untuk anak di bawah
+      usia 13 tahun. Kami tidak secara sadar mengumpulkan informasi pribadi dari anak-anak.
+    </p>
+
+    <h2>5. Perubahan Kebijakan Privasi</h2>
+    <p>
+      Kebijakan Privasi ini dapat diperbarui sewaktu-waktu jika ada penambahan fitur atau
+      penyesuaian kepatuhan. Setiap perubahan akan ditampilkan pada halaman ini dengan tanggal
+      pembaruan terbaru.
+    </p>
+
+    <h2>6. Hubungi Kami</h2>
+    <p>
+      Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi pengembang melalui email:
+      <a href="mailto:Rickonajmudin@gmail.com">Rickonajmudin@gmail.com</a>.
+    </p>
+  </main>
+</body>
+
+</html>
